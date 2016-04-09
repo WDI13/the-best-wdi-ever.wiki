@@ -3,6 +3,7 @@ Ordered as JS would order them...
 - https://github.com/bhuvanatn – Bhuvana
 - https://github.com/cjrcooper – Chris
 - https://github.com/danbennetts – Dan
+- https://github.com/danielmoi – Dan
 - https://github.com/dieser – Dale
 - https://github.com/dhaynesxx – Dave
 - https://github.com/donalmond – Tom
