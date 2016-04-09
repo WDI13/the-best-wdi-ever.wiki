@@ -2,8 +2,8 @@ Ordered as JS would order them...
 
 - https://github.com/bhuvanatn – Bhuvana
 - https://github.com/cjrcooper – Chris
-- https://github.com/danbennetts – Dan
-- https://github.com/danielmoi – Dan
+- https://github.com/danbennetts – Dan B
+- https://github.com/danielmoi – Dan M
 - https://github.com/dieser – Dale
 - https://github.com/dhaynesxx – Dave
 - https://github.com/donalmond – Tom
@@ -17,9 +17,9 @@ Ordered as JS would order them...
 - https://github.com/prateekobi – Prateek
 - https://github.com/prazwal – Prazwal
 - https://github.com/ranyaz – Rany
-- https://github.com/SamHumphreys – Sam
+- https://github.com/SamHumphreys – Sam H
 - https://github.com/Sup3rNov4 – Jae
-- https://github.com/samanthaDiamond – Samantha
+- https://github.com/samanthaDiamond – Sam D
 - https://github.com/twany – Alan
 - https://github.com/twosmalltrees – Harrison
 
