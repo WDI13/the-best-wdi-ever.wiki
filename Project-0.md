@@ -9,12 +9,12 @@ Chris
 - link:
 
 ***
-Dan
+Dan B
 - name:
 - link:
 
 ***
-Dan
+Dan M
 - name:
 - link:
 
@@ -84,7 +84,7 @@ Rany
 - link:
 
 ***
-Sam
+Sam H
 - name:
 - link:
 
@@ -94,7 +94,7 @@ Jae
 - link:
 
 ***
-Samantha
+Sam D
 - name:
 - link:
 
