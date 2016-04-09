@@ -1,4 +1,4 @@
-Welcome to the WDI13 wiki!
+Ordered as JS would order them...
 
 - https://github.com/bhuvanatn – Bhuvana
 - https://github.com/cjrcooper – Chris
