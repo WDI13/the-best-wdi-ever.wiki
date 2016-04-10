@@ -1,49 +1,75 @@
-Ordered as JS would order them...
+In boring alphabetical order
 
-- https://github.com/bhuvanatn
-  - Bhuvana
-- https://github.com/cjrcooper
-  - Chris
-- https://github.com/danbennetts
-  - Dan B
-- https://github.com/danielmoi
-  - Dan M
-- https://github.com/dieser
-  - Dale
-- https://github.com/dhaynesxx
-  - Dave
-- https://github.com/donalmond
-  - Tom
-- https://github.com/emilyquill 
-  - Emily
-- https://github.com/ianlenehan
-  - Ian
-- https://github.com/jennmawhinney
-  - Jenn
-- https://github.com/jestingrabbit 
-  - Bill
-- https://github.com/joshpanebianco
-  - Josh
-- https://github.com/mgundies
-  - Marc
-- https://github.com/minikus
-  - Carmen
-- https://github.com/prateekobi
-  - Prateek
-- https://github.com/prazwal
-  - Prazwal
-- https://github.com/ranyaz
-  - Rany
-- https://github.com/SamHumphreys
-  - Sam H
-- https://github.com/Sup3rNov4
-  - Jae
-- https://github.com/samanthaDiamond
-  - Sam D
-- https://github.com/twany
-  - Alan
-- https://github.com/twosmalltrees
-  - Harrison
+
+- Alan
+  - https://github.com/twany
+
+- Bill
+  - https://github.com/jestingrabbit 
+
+- Bhuvana
+  - https://github.com/bhuvanatn
+
+- Carmen
+  - https://github.com/minikus
+
+- Chris
+  - https://github.com/cjrcooper
+
+- Dale
+  - https://github.com/dieser
+
+- Dan B
+  - https://github.com/danbennetts
+
+- Dan M
+  - https://github.com/danielmoi
+
+- Dave
+  - https://github.com/dhaynesxx
+
+- Emily
+  - https://github.com/emilyquill 
+
+- Harrison
+  - https://github.com/twosmalltrees
+
+- Ian
+  - https://github.com/ianlenehan
+
+- Jae
+  - https://github.com/Sup3rNov4
+
+- Jenn
+  - https://github.com/jennmawhinney
+
+- Josh
+  - https://github.com/joshpanebianco
+
+- Marc
+  - https://github.com/mgundies
+
+- Prateek
+  - https://github.com/prateekobi
+
+- Prazwal
+  - https://github.com/prazwal
+
+- Rany
+  - https://github.com/ranyaz
+
+- Sam D
+  - https://github.com/samanthaDiamond
+
+- Sam H
+  - https://github.com/SamHumphreys
+
+- Tom
+  - https://github.com/donalmond
+
+
+
+
 
 
 
