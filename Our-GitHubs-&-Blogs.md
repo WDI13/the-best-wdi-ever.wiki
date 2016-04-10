@@ -1,7 +1,7 @@
 Ordered as JS would order them...
 
 - https://github.com/bhuvanatn
- – Bhuvana
+  - Bhuvana
 - https://github.com/cjrcooper – Chris
 - https://github.com/danbennetts – Dan B
 - https://github.com/danielmoi – Dan M
