@@ -28,7 +28,7 @@ Order a coffee, get it delivered, and track your coffee in transit!
 
 Team: Bill, Chris, Bhuvana, Dave
 
-Repo:
+Repo: https://github.com/bhuvanatn/coffee-run
 
 Site: coffffeerun.herokuapp.com
 
@@ -45,16 +45,6 @@ Live: https://buddy-up.herokuapp.com
 
 ***
 
-## CoffeeRun
-Order a coffee and let other people get it for you! Track your delivery in real time
-
-Team: Chris, Dave, Bill & Bhuvana
-
-Repo: https://github.com/bhuvanatn/coffee-run
-
-Live: https://cofffeerun.herokuapp.com/
-
-***
 
 
 
