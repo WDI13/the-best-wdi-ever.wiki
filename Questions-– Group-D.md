@@ -9,6 +9,20 @@ x.empty? # true
 x.nil? # false
 ```
 
+Eg 2.
+```
+x = []
+x.empty? # true
+x.nil? # false
+```
+
+Eg 3.
+```
+x = {}
+x.empty? # true
+x.nil? # false
+```
+
 
 ## What is a framework?
 
