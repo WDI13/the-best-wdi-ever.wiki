@@ -1,3 +1,7 @@
+Google Spreadsheet
+https://docs.google.com/spreadsheets/d/1CSOQP8tC0cgpljfj1k8piCcqDeeuyca2cvvNaSgI8nE/edit#gid=0
+
+
 ## Explain the difference between empty? and nil?
 In Ruby, `nil` is an object, so methods can be called on it.
 ie. `nil.class` will be `NilClass`
