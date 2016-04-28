@@ -28,7 +28,7 @@ x.nil? # false
 ## What is a framework?
 A framework
 - is a universal, reusable software environment that provides particular functionality as part of a larger software platform to facilitate development of software applications
-- is a software framework is a re-usable **design** for a software system (or subsystem).
+- is a re-usable **design** for a software system (or subsystem).
 - embodies some abstract design, with more behavior built in. In order to use it you need to insert your behavior into various places in the framework either by subclassing or by plugging in your own classes. The framework's code then calls your code at these points.
 - Eg. Rails, Backbone, AngularJS, React
 
@@ -40,6 +40,19 @@ A library
 
 
 Summary
-- your code calls a library but a framework calls your code (this is called "Inversion of Control")
+- the defining difference between a library and a framework is Inversion of Control.
+- (this means: your code calls a library but a framework calls your code)
 
 ## How does MVC work?
+The chief outcome of MVC architecture is the **separation of concerns**.
+
+M = Model
+The model represents data. It can be a single object, or a collection of objects.
+
+V = View
+The view is the visual representation of the data.
+
+C = Controller
+The controller controls the interactions between the Model and View.
+
+A advantage of MVC architecture is that it allows easier collaboration between teams, and working with a large codebase (many many lines of code). It allows code to be more modular.
