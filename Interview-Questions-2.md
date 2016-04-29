@@ -22,6 +22,9 @@ Methods
 class Artist < ActiveRecord::Base
   private
     def secret_value
+      44
+    end
+  end
 
 end
 ``` 
