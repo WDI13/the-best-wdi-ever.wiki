@@ -25,6 +25,7 @@ For example, Active Record transforms data in SQL tables into objects, that can 
 
 ## What is TDD?
 Test-driven development (TDD) is a software development process that relies on the repetition of a very short development cycle: 
+
 1. Write Test = (initially failing) automated test case is written that defines a desired improvement or new function.
 2. Run Test
 3. Write Code = the minimum amount of code to pass that test
