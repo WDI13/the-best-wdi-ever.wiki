@@ -31,6 +31,7 @@ end
 
 
 
+
 ## What is ORM in Rails?
 Object Relational Mapping is a programming technique for converting data between incompatible type systems.
 For example, Active Record transforms data in SQL tables into objects, that can be accessed using Ruby object notation.
