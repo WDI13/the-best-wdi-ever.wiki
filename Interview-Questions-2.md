@@ -31,4 +31,4 @@ Test-driven development (TDD) is a software development process that relies on t
 4. Run Test
 5. If test fails, go back to Step 3. If test passes, go back to Step 1 (new test)
 
-[Link](http://www.agiledata.org/images/tddSteps.jpg)
+![Link](http://www.agiledata.org/images/tddSteps.jpg)
