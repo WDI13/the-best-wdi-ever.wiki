@@ -17,6 +17,15 @@ class Artist < ActiveRecord::Base
 end
 ``` 
 
+Methods
+```
+class Artist < ActiveRecord::Base
+  private
+    def secret_value
+
+end
+``` 
+
 
 
 ## What is ORM in Rails?
